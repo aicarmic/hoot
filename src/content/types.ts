@@ -22,6 +22,11 @@ export interface Deck {
   /** Groups decks inside a level on the home screen, e.g. "Unit 3 · Family". */
   unit?: string
   /**
+   * Heading on Learn for decks outside the languages, e.g. "9th Grade" to put a math review and
+   * a grammar review together. Defaults to `subject`, which still sets the badge.
+   */
+  section?: string
+  /**
    * "dialogue": the prompt is a line someone says to you (in the target language)
    * and the answer is a natural reply, also in the target language.
    * "problem": the prompt is a problem to work out on paper (math, physics…). Line breaks in

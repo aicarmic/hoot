@@ -3,7 +3,7 @@ import type { Deck } from '../content/types'
 import { deckStats, today } from '../lib/srs'
 import { store } from '../lib/store'
 import type { CSSProperties } from 'react'
-import { COMING_SOON, isLanguage, subjectSlug } from '../content/subjects'
+import { COMING_SOON, isLanguage, sectionOf, subjectSlug } from '../content/subjects'
 import { Icon } from '../ui/Icon'
 import { SubjectBadge } from '../ui/SubjectBadge'
 import { Nudges } from './Nudges'
@@ -21,7 +21,12 @@ export function Home({ decks }: { decks: Deck[] }) {
   const week = weekCount()
   const bySubject = decksBySubject(decks)
   const languages = [...bySubject].filter(([, list]) => isLanguage(list))
-  const others = [...bySubject].filter(([, list]) => !isLanguage(list))
+  // Other decks sit under their section (their subject unless the deck names a section).
+  const others = new Map<string, Deck[]>()
+  for (const [, list] of bySubject) {
+    if (isLanguage(list)) continue
+    for (const d of list) others.set(sectionOf(d), [...(others.get(sectionOf(d)) ?? []), d])
+  }
   // A coming-soon subject keeps its heading and card until real decks for it exist.
   const soon = COMING_SOON.filter((name) => !bySubject.has(name))
   return (
@@ -40,9 +45,9 @@ export function Home({ decks }: { decks: Deck[] }) {
           </div>
         </section>
       )}
-      {others.map(([subject, list]) => (
-        <section key={subject} className="stack">
-          <h2 className="h-section">{subject}</h2>
+      {[...others].map(([section, list]) => (
+        <section key={section} className="stack">
+          <h2 className="h-section">{section}</h2>
           <div className="classes">
             {list.map((d) => (
               <ModuleCard key={d.id} deck={d} />

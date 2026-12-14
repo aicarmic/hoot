@@ -20,3 +20,8 @@ export function subjectFromSlug(slug: string, subjects: Iterable<string>): strin
   for (const s of subjects) if (subjectSlug(s) === slug) return s
   return undefined
 }
+
+/** The Learn heading a non-language deck sits under: its `section`, or else its subject. */
+export function sectionOf(deck: Deck): string {
+  return deck.section ?? deck.subject
+}
