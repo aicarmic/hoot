@@ -10,7 +10,7 @@
   "cards": [
     {
       "id": "comma-fanboys",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nThe game ran late so we missed dinner.",
       "answer": "The game ran late, so we missed dinner.",
       "choices": [
         "The game ran late so, we missed dinner.",
@@ -25,7 +25,7 @@
     },
     {
       "id": "comma-no-fanboys",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence (it may need nothing):\nJordan grabbed his backpack and ran to the bus.",
       "answer": "Jordan grabbed his backpack and ran to the bus.",
       "choices": [
         "Jordan grabbed his backpack, and ran to the bus.",
@@ -40,7 +40,7 @@
     },
     {
       "id": "comma-list",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nWe packed sandwiches chips and lemonade for the hike.",
       "answer": "We packed sandwiches, chips, and lemonade for the hike.",
       "choices": [
         "We packed sandwiches chips and lemonade for the hike.",
@@ -84,7 +84,7 @@
     },
     {
       "id": "comma-nonessential",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nMy phone which I got for my birthday has a cracked screen.",
       "answer": "My phone, which I got for my birthday, has a cracked screen.",
       "choices": [
         "My phone which I got for my birthday has a cracked screen.",
@@ -99,7 +99,7 @@
     },
     {
       "id": "comma-essential",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence (it may need nothing):\nThe jacket that I bought last week already has a hole.",
       "answer": "The jacket that I bought last week already has a hole.",
       "choices": [
         "The jacket, that I bought last week, already has a hole.",
@@ -114,7 +114,7 @@
     },
     {
       "id": "comma-address-start",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nNiko please take out the trash",
       "answer": "Niko, please take out the trash.",
       "choices": [
         "Niko please, take out the trash.",
@@ -128,7 +128,7 @@
     },
     {
       "id": "comma-address-end",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nAre you ready for the test Mom",
       "answer": "Are you ready for the test, Mom?",
       "choices": [
         "Are you ready for the test Mom?",
@@ -143,7 +143,7 @@
     },
     {
       "id": "semi-related",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Join these with the right punctuation:\nThe bus was late we walked to school.",
       "answer": "The bus was late; we walked to school.",
       "choices": [
         "The bus was late, we walked to school.",
@@ -157,7 +157,7 @@
     },
     {
       "id": "semi-however",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nI studied all weekend however I still felt nervous.",
       "answer": "I studied all weekend; however, I still felt nervous.",
       "choices": [
         "I studied all weekend, however, I still felt nervous.",
@@ -172,7 +172,7 @@
     },
     {
       "id": "semi-as-a-result",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nThe power went out as a result we played board games.",
       "answer": "The power went out; as a result, we played board games.",
       "choices": [
         "The power went out, as a result, we played board games.",
@@ -200,7 +200,7 @@
     },
     {
       "id": "semi-series",
-      "prompt": "Which sentence is punctuated correctly?",
+      "prompt": "Punctuate this sentence:\nOur ski trips took us to Vail Colorado Park City Utah and Jackson Wyoming.",
       "answer": "Our ski trips took us to Vail, Colorado; Park City, Utah; and Jackson, Wyoming.",
       "choices": [
         "Our ski trips took us to Vail, Colorado, Park City, Utah, and Jackson, Wyoming.",
@@ -215,7 +215,7 @@
     },
     {
       "id": "semi-before-fanboys",
-      "prompt": "Both halves of this sentence already contain commas. Which version follows the study guide?",
+      "prompt": "Both halves already have commas. Punctuate where they join:\nMaya packed shorts, sandals, and sunscreen and Leo packed boots, gloves, and a scarf.",
       "answer": "Maya packed shorts, sandals, and sunscreen; and Leo packed boots, gloves, and a scarf.",
       "choices": [
         "Maya packed shorts; sandals; and sunscreen, and Leo packed boots, gloves, and a scarf.",
@@ -398,7 +398,7 @@
     },
     {
       "id": "mixed-1",
-      "prompt": "Which sentence is correct?",
+      "prompt": "Punctuate this sentence:\nMom its time to leave however the car wont start.",
       "answer": "Mom, it's time to leave; however, the car won't start.",
       "choices": [
         "Mom it's time to leave; however, the car won't start.",
@@ -414,7 +414,7 @@
     },
     {
       "id": "mixed-2",
-      "prompt": "Which sentence is correct?",
+      "prompt": "Punctuate this sentence:\nAfter the game ended the players parents cheered.",
       "answer": "After the game ended, the players' parents cheered.",
       "choices": [
         "After the game ended the player's parents cheered.",
