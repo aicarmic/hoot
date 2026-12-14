@@ -1,0 +1,430 @@
+{
+  "id": "en9-grammar-s1-final",
+  "title": "Semester 1 grammar final: practice test",
+  "subject": "English",
+  "level": "English 9",
+  "unit": "Semester 1 final",
+  "kind": "problem",
+  "promptLabel": "Question",
+  "answerLabel": "Answer",
+  "cards": [
+    {
+      "id": "comma-fanboys",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "The game ran late, so we missed dinner.",
+      "choices": [
+        "The game ran late so, we missed dinner.",
+        "The game ran late so we missed, dinner.",
+        "The game, ran late so we missed dinner."
+      ],
+      "hint": "Is there a complete sentence on both sides of so?",
+      "steps": [
+        "\"The game ran late\" and \"we missed dinner\" are both complete sentences.",
+        "They're joined by so, a FANBOYS word, so the comma goes right before so."
+      ]
+    },
+    {
+      "id": "comma-no-fanboys",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "Jordan grabbed his backpack and ran to the bus.",
+      "choices": [
+        "Jordan grabbed his backpack, and ran to the bus.",
+        "Jordan grabbed his backpack and, ran to the bus.",
+        "Jordan, grabbed his backpack and ran to the bus."
+      ],
+      "hint": "Is there a complete sentence after and?",
+      "steps": [
+        "\"ran to the bus\" has no subject of its own, so it isn't a complete sentence.",
+        "No complete sentence on both sides of and means no comma, like the guide's \"Mara cleared the table and did the dishes.\""
+      ]
+    },
+    {
+      "id": "comma-list",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "We packed sandwiches, chips, and lemonade for the hike.",
+      "choices": [
+        "We packed sandwiches chips and lemonade for the hike.",
+        "We packed, sandwiches, chips, and lemonade for the hike.",
+        "We packed sandwiches, chips and, lemonade for the hike."
+      ],
+      "steps": [
+        "Sandwiches, chips, and lemonade are items in a list.",
+        "Commas separate the items, including the one before and."
+      ]
+    },
+    {
+      "id": "comma-intro-clause",
+      "prompt": "Where does the comma go?\nBecause the roads were icy school started late.",
+      "answer": "After icy",
+      "choices": [
+        "After Because",
+        "After school",
+        "No comma is needed"
+      ],
+      "hint": "Find where the opening part ends.",
+      "steps": [
+        "\"Because the roads were icy\" is an introductory clause that starts with because.",
+        "The comma goes after it: Because the roads were icy, school started late."
+      ]
+    },
+    {
+      "id": "comma-intro-phrase",
+      "prompt": "Does this sentence need a comma?\nIn the middle of the long winter break we visited Grandma.",
+      "answer": "Yes, after break",
+      "choices": [
+        "No, the opening phrase is too short",
+        "Yes, after middle",
+        "Yes, after visited"
+      ],
+      "hint": "Count the words in the opening phrase.",
+      "steps": [
+        "\"In the middle of the long winter break\" is an introductory prepositional phrase of 8 words.",
+        "The guide says a phrase of more than 4 words gets a comma: In the middle of the long winter break, we visited Grandma."
+      ]
+    },
+    {
+      "id": "comma-nonessential",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "My phone, which I got for my birthday, has a cracked screen.",
+      "choices": [
+        "My phone which I got for my birthday has a cracked screen.",
+        "My phone, which I got for my birthday has a cracked screen.",
+        "My phone which I got, for my birthday, has a cracked screen."
+      ],
+      "hint": "Can you take the which part out and keep the meaning?",
+      "steps": [
+        "\"which I got for my birthday\" is extra information. Take it out and the sentence still works.",
+        "Nonessential parts get a comma on both sides."
+      ]
+    },
+    {
+      "id": "comma-essential",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "The jacket that I bought last week already has a hole.",
+      "choices": [
+        "The jacket, that I bought last week, already has a hole.",
+        "The jacket that I bought, last week, already has a hole.",
+        "The jacket, that I bought last week already has a hole."
+      ],
+      "hint": "Does the that part tell you which jacket?",
+      "steps": [
+        "\"that I bought last week\" tells you which jacket, so it's essential.",
+        "Essential clauses, often starting with that, get no commas."
+      ]
+    },
+    {
+      "id": "comma-address-start",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "Niko, please take out the trash.",
+      "choices": [
+        "Niko please, take out the trash.",
+        "Niko please take out the trash.",
+        "Niko please take out, the trash."
+      ],
+      "steps": [
+        "You're talking to Niko, so his name is direct address.",
+        "At the start of a sentence, put a comma right after the name."
+      ]
+    },
+    {
+      "id": "comma-address-end",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "Are you ready for the test, Mom?",
+      "choices": [
+        "Are you ready for the test Mom?",
+        "Are you ready for the test, Mom.",
+        "Are you ready, for the test Mom?"
+      ],
+      "hint": "Two things to check: the comma and the end mark.",
+      "steps": [
+        "Mom is being spoken to, so it's direct address.",
+        "At the end, put a comma before the name, then the right end mark. It's a question, so it ends with a question mark."
+      ]
+    },
+    {
+      "id": "semi-related",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "The bus was late; we walked to school.",
+      "choices": [
+        "The bus was late, we walked to school.",
+        "The bus was late; and we walked to school.",
+        "The bus was; late we walked to school."
+      ],
+      "steps": [
+        "\"The bus was late\" and \"we walked to school\" are complete, related sentences with no FANBOYS word between them.",
+        "Join them with a semicolon. A comma alone can't join two sentences."
+      ]
+    },
+    {
+      "id": "semi-however",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "I studied all weekend; however, I still felt nervous.",
+      "choices": [
+        "I studied all weekend, however, I still felt nervous.",
+        "I studied all weekend; however I still felt nervous.",
+        "I studied all weekend however; I still felt nervous."
+      ],
+      "hint": "However is a conjunctive adverb.",
+      "steps": [
+        "However joins two complete sentences here.",
+        "With a conjunctive adverb: semicolon before it, comma after it."
+      ]
+    },
+    {
+      "id": "semi-as-a-result",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "The power went out; as a result, we played board games.",
+      "choices": [
+        "The power went out, as a result, we played board games.",
+        "The power went out; as a result we played board games.",
+        "The power went out as a result; we played board games."
+      ],
+      "steps": [
+        "\"As a result\" is a transitional expression joining two complete sentences.",
+        "Semicolon before it, comma after it, the same as with however."
+      ]
+    },
+    {
+      "id": "semi-which-word",
+      "prompt": "When this word joins two complete sentences, it needs a semicolon before it and a comma after it. Which word is it?",
+      "answer": "therefore",
+      "choices": [
+        "and",
+        "but",
+        "because"
+      ],
+      "steps": [
+        "Therefore is a conjunctive adverb, so it takes a semicolon before and a comma after.",
+        "And and but are FANBOYS (a comma before), and because starts a dependent clause."
+      ]
+    },
+    {
+      "id": "semi-series",
+      "prompt": "Which sentence is punctuated correctly?",
+      "answer": "Our ski trips took us to Vail, Colorado; Park City, Utah; and Jackson, Wyoming.",
+      "choices": [
+        "Our ski trips took us to Vail, Colorado, Park City, Utah, and Jackson, Wyoming.",
+        "Our ski trips took us to Vail; Colorado, Park City; Utah, and Jackson; Wyoming.",
+        "Our ski trips took us to; Vail, Colorado, Park City, Utah, and Jackson, Wyoming."
+      ],
+      "hint": "Each item already has a comma inside it.",
+      "steps": [
+        "Each place (Vail, Colorado) already has a comma inside it.",
+        "So semicolons separate the items, like the guide's Oslo, Norway; Paris, France; and London, England."
+      ]
+    },
+    {
+      "id": "semi-before-fanboys",
+      "prompt": "Both halves of this sentence already contain commas. Which version follows the study guide?",
+      "answer": "Maya packed shorts, sandals, and sunscreen; and Leo packed boots, gloves, and a scarf.",
+      "choices": [
+        "Maya packed shorts; sandals; and sunscreen, and Leo packed boots, gloves, and a scarf.",
+        "Maya packed shorts, sandals, and sunscreen and; Leo packed boots, gloves, and a scarf.",
+        "Maya packed, shorts, sandals, and sunscreen; and Leo packed, boots, gloves, and a scarf."
+      ],
+      "steps": [
+        "Each half is a complete sentence with a comma list inside it.",
+        "The guide says to use a semicolon, not a comma, before the FANBOYS word in that case, like the June and Josh example."
+      ]
+    },
+    {
+      "id": "apos-contraction",
+      "prompt": "Which is the correct contraction of \"should not\"?",
+      "answer": "shouldn't",
+      "choices": [
+        "should'nt",
+        "shouldnt'",
+        "shoul'dnt"
+      ],
+      "steps": [
+        "The apostrophe goes where the missing letter was.",
+        "\"Not\" loses its o, so the apostrophe goes between n and t: shouldn't."
+      ]
+    },
+    {
+      "id": "apos-singular",
+      "prompt": "The desk belongs to one teacher. Which is correct?",
+      "answer": "the teacher's desk",
+      "choices": [
+        "the teachers desk",
+        "the teachers' desk",
+        "the teacher's' desk"
+      ],
+      "steps": [
+        "One owner (singular): add an apostrophe and s.",
+        "So it's the teacher's desk."
+      ]
+    },
+    {
+      "id": "apos-plural",
+      "prompt": "The lockers belong to all the players. Which is correct?",
+      "answer": "the players' lockers",
+      "choices": [
+        "the player's lockers",
+        "the players's lockers",
+        "the players lockers"
+      ],
+      "steps": [
+        "Many owners (plural) and the word already ends in s.",
+        "Just add an apostrophe after the s: the players' lockers."
+      ]
+    },
+    {
+      "id": "apos-shared",
+      "prompt": "Sam and Alex share one dog. Which is correct?",
+      "answer": "Sam and Alex's dog",
+      "choices": [
+        "Sam's and Alex's dog",
+        "Sams and Alexs dog",
+        "Sam's and Alex dog"
+      ],
+      "steps": [
+        "They own the dog together, so the ownership is shared.",
+        "Shared: one apostrophe and s, on the last name only."
+      ]
+    },
+    {
+      "id": "apos-separate",
+      "prompt": "Sam and Alex each have their own phone. Which is correct?",
+      "answer": "Sam's and Alex's phones",
+      "choices": [
+        "Sam and Alex's phones",
+        "Sams' and Alexs' phones",
+        "Sam and Alexs' phones"
+      ],
+      "steps": [
+        "Each owns a different phone, so the ownership is separate.",
+        "Separate: an apostrophe and s after each name."
+      ]
+    },
+    {
+      "id": "apos-its",
+      "prompt": "Fill in the blanks:\n___ going to snow tonight, and the dog wants ___ blanket.",
+      "answer": "It's ... its",
+      "choices": [
+        "Its ... its",
+        "It's ... it's",
+        "Its ... it's"
+      ],
+      "hint": "Try saying \"it is\" in each blank.",
+      "steps": [
+        "First blank: \"It is going to snow\" works, so it's the contraction It's.",
+        "Second blank shows possession. Possessive its never takes an apostrophe."
+      ]
+    },
+    {
+      "id": "title-novel",
+      "prompt": "How do you write the title of a novel, like The Outsiders?",
+      "answer": "Italics or underline",
+      "choices": [
+        "Quotation marks",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "A book is a major work.",
+        "Major works are in italics, or underlined when you write by hand."
+      ]
+    },
+    {
+      "id": "title-song",
+      "prompt": "How do you write the title of a song?",
+      "answer": "Quotation marks",
+      "choices": [
+        "Italics or underline",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "A song is a minor work.",
+        "Minor works go in quotation marks, like \"Anti-Hero\"."
+      ]
+    },
+    {
+      "id": "title-episode",
+      "prompt": "How do you write the title of one episode of a TV show?",
+      "answer": "Quotation marks",
+      "choices": [
+        "Italics or underline",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "The show is a major work, but one episode is a minor work.",
+        "Episodes go in quotation marks."
+      ]
+    },
+    {
+      "id": "title-poem-collection",
+      "prompt": "How do you write the title of a whole collection of poems?",
+      "answer": "Italics or underline",
+      "choices": [
+        "Quotation marks",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "A single poem goes in quotation marks.",
+        "A whole collection of poetry is a major work, so it's italicized or underlined, like Questions about Angels."
+      ]
+    },
+    {
+      "id": "title-ship",
+      "prompt": "How do you write the name of a famous ship, like the Titanic?",
+      "answer": "Italics or underline",
+      "choices": [
+        "Quotation marks",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "The guide lists significant pieces of transportation as major works.",
+        "Italicize or underline the name, like USS Constitution."
+      ]
+    },
+    {
+      "id": "title-article",
+      "prompt": "How do you write the title of an article in a magazine?",
+      "answer": "Quotation marks",
+      "choices": [
+        "Italics or underline",
+        "Bold",
+        "All capital letters"
+      ],
+      "steps": [
+        "The magazine is a major work, but one article in it is a minor work.",
+        "Articles go in quotation marks."
+      ]
+    },
+    {
+      "id": "mixed-1",
+      "prompt": "Which sentence is correct?",
+      "answer": "Mom, it's time to leave; however, the car won't start.",
+      "choices": [
+        "Mom it's time to leave; however, the car won't start.",
+        "Mom, its time to leave; however, the car won't start.",
+        "Mom, it's time to leave, however, the car won't start."
+      ],
+      "hint": "Check the name, it's, and however.",
+      "steps": [
+        "Mom is direct address, so a comma follows it.",
+        "\"It is time\" means it's.",
+        "However joins two sentences: semicolon before, comma after."
+      ]
+    },
+    {
+      "id": "mixed-2",
+      "prompt": "Which sentence is correct?",
+      "answer": "After the game ended, the players' parents cheered.",
+      "choices": [
+        "After the game ended the player's parents cheered.",
+        "After the game ended, the player's parents' cheered.",
+        "After the game, ended the players' parents cheered."
+      ],
+      "steps": [
+        "\"After the game ended\" is an introductory clause starting with after, so a comma follows it.",
+        "The parents belong to many players, so it's players'. \"Parents\" here is just a plural, with no apostrophe."
+      ]
+    }
+  ]
+}
