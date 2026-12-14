@@ -104,6 +104,24 @@ export async function turnOff(): Promise<PushState> {
   return 'off'
 }
 
+/**
+ * Show a test notification on this device right away, through the same service worker
+ * that shows the real reminders. It checks the phone's own settings (permission, Focus,
+ * Scheduled Summary), not the server path.
+ */
+export async function sendTestNotification(): Promise<void> {
+  if (!supported() || Notification.permission !== 'granted') throw new Error('Notifications aren’t allowed for Hoot on this device.')
+  const reg = await registration()
+  if (!reg) throw new Error('This browser can’t show reminders.')
+  await reg.showNotification('Hoot', {
+    body: 'Test reminder: notifications work on this device.',
+    icon: new URL('icons/icon-192.png', reg.scope).href,
+    badge: new URL('icons/badge-96.png', reg.scope).href,
+    tag: 'hoot-test',
+    data: { url: reg.scope },
+  })
+}
+
 function prefColumns(p: ReminderPrefs) {
   return { tz: timeZone(), daily_hour: p.dailyHour, quiz_day: p.quizDay, quiz_hour: p.quizHour }
 }

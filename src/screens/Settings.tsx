@@ -3,7 +3,7 @@ import { allDecks } from '../content'
 import { SAT_DECK_ID } from '../content/sat'
 import { useAccount } from '../lib/account'
 import { classTitle, leave, setReminders, useEnrollments } from '../lib/enrollment'
-import { pushState, savePrefsToServer, turnOff, turnOn, type PushState } from '../lib/push'
+import { pushState, savePrefsToServer, sendTestNotification, turnOff, turnOn, type PushState } from '../lib/push'
 import { DAYS, hourLabel, loadPrefs, storePrefs, timeZone, type ReminderPrefs } from '../lib/reminderPrefs'
 import { Icon } from '../ui/Icon'
 
@@ -47,6 +47,7 @@ function Reminders() {
   const [prefs, setPrefs] = useState<ReminderPrefs>(loadPrefs)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
+  const [tested, setTested] = useState(false)
   const satEnrolled = !!useEnrollments().enrollments[SAT_DECK_ID]
 
   useEffect(() => {
@@ -97,6 +98,29 @@ function Reminders() {
           </button>
         )}
       </div>
+      {state === 'on' && uid && (
+        <div className="row">
+          <button
+            type="button"
+            className="uy-btn uy-state uy-btn--tonal"
+            disabled={busy}
+            onClick={() =>
+              void run(async () => {
+                setTested(false)
+                await sendTestNotification()
+                setTested(true)
+              })
+            }
+          >
+            Send a test reminder
+          </button>
+          <span className="meta">
+            {tested
+              ? 'Sent. If nothing showed up, check this phone’s notification settings for Hoot, and any Focus mode or Scheduled Summary.'
+              : 'Shows a reminder on this device now.'}
+          </span>
+        </div>
+      )}
 
       <div className="settings-grid">
         <Select

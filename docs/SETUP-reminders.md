@@ -70,6 +70,10 @@ Mac mini.
 - **iPhone (iOS 16.4 or later):** reminders only work from the Home Screen app. In Safari, tap
   Share → Add to Home Screen, open Hoot from the Home Screen, sign in, then turn the reminder on
   there. Make sure Settings → Notifications → Hoot is allowed. Focus modes can hold it back.
+- **Checking a phone:** with reminders on, Settings in Hoot has **Send a test reminder**. It shows
+  a notification on that device straight away, through the same service worker as the real
+  reminders. If it doesn't appear, the phone is holding it back (notification settings, Focus, or
+  Scheduled Summary on iPhone). It doesn't test the server side; the SAT reminders run log does.
 
 ## Good to know
 
